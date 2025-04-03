@@ -9,10 +9,10 @@ wss.on("connection", (ws, req) => {
     const urlParams = new URLSearchParams(req.url.split("?")[1]);
     const sala = urlParams.get("sala");
 
-    if (!sala) {
-        ws.close();
-        return;
-    }
+    // if (!sala) {
+    //     ws.close();
+    //     return;
+    // }
 
     if (!salas[sala]) {
         salas[sala] = new Set();
